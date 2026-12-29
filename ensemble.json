@@ -1,0 +1,10 @@
+{
+  "seeds": [314, 917, 1501],
+  "weights": {
+    "attentionfixed": 0.20,
+    "attention2fixed": 0.20,
+    "kernel": 0.25,
+    "local": 0.18,
+    "selected": 0.17
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "df_edges.parquet": {
+    "bytes": 200345839,
+    "sha256": "ec1d73ded7dee1bab84ae7684a4cb1f37edfa8a8b137f7f5ea04d276b9ee72e4"
+  },
+  "df_nodes.parquet": {
+    "bytes": 1044516949,
+    "sha256": "7b03293f0a9f0965587e760bc2e67f8a4e54f734612e638467cc5fd17fd6d32f"
+  },
+  "sample_submission.csv": {
+    "bytes": 46558,
+    "sha256": "70ef6a273f196167065b0fe3a18a9a6e404989ed403897241de637c8ab06ae1b"
+  },
+  "test.csv": {
+    "bytes": 93066,
+    "sha256": "8612ede0bb974c6534a809028b368cb2e6a47f082a5ad1178df5f97903bc7ef7"
+  },
+  "train.csv": {
+    "bytes": 209045,
+    "sha256": "b23d980186380507d82e20c499b9e05d7cd22af7cd87f0e6366c910527f245e5"
+  }
+}
